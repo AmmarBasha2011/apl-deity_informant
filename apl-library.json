@@ -1,0 +1,20 @@
+{
+  "name": "deity_informant",
+  "package": "deity-informant",
+  "version": "1.0.0",
+  "title": "مكتبة deity_informant — مكتبة deity_informant للغة APL للغة APL",
+  "description": "مكتبة deity_informant للغة APL. كلمات عربية للغة APL تلف حزمة deity_informant.",
+  "entry": "deity_informant_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "deity-informant"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "deity_informant"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-deity_informant"
+}
